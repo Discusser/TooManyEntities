@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "io.github.discusser.toomanyentities.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "minVersion": "0.8",
+  "plugin": "io.github.discusser.toomanyentities.mixin.TooManyEntitiesMixinPlugin",
+  "mixins": [
+    "client.CommonWorldRendererMixin",
+    "client.EntityCullingWorldRendererMixin",
+    "client.EntityRenderDispatcherMixin",
+    "client.LevelRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
