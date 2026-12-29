@@ -33,9 +33,9 @@ public class TooManyEntitiesConfig implements ConfigData {
     @ConfigEntry.Category(value = "general")
     @ConfigEntry.Gui.Tooltip()
     public Boolean applyMaxPassiveCount = false;
-//    @ConfigEntry.Category(value = "general")
-//    @ConfigEntry.Gui.Tooltip()
-//    public Boolean useEntityCulling = false;
+    @ConfigEntry.Category(value = "general")
+    @ConfigEntry.Gui.Tooltip()
+    public Boolean useEntityCulling = false;
     @ConfigEntry.Category(value = "general")
     @ConfigEntry.Gui.Tooltip()
     public Boolean hideBasedOnDistance = true;

@@ -8,7 +8,7 @@ version="${mod_version}" #mandatory
 displayName="${mod_name}" #mandatory
 
 # A file name (in the root of the mod JAR) containing a logo for display
-logoFile="logo.png" #optional
+iconFile="logo.png" #optional
 
 authors="Discusser"
 
@@ -41,9 +41,9 @@ config="${mod_id}.mixins.json"
     ordering="NONE"
     side="CLIENT"
 
-#[[dependencies.${mod_id}]] #optional
-#modId="entityculling" #mandatory
-#type="optional" #mandatory
-#versionRange="[{entityculling_version},)" #mandatory
-#ordering="NONE"
-#side="BOTH"
+[[dependencies.${mod_id}]] #optional
+    modId="entityculling" #mandatory
+    type="optional" #mandatory
+    versionRange="[${entityculling_version},)" #mandatory
+    ordering="NONE"
+    side="CLIENT"

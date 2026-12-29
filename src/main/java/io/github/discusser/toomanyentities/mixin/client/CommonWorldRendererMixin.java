@@ -4,8 +4,6 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import io.github.discusser.toomanyentities.TooManyEntitiesClient;
 import io.github.discusser.toomanyentities.access.WorldRendererAccess;
 import io.github.discusser.toomanyentities.config.TooManyEntitiesConfig;
-import net.minecraft.client.Camera;
-import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.renderer.LevelRenderer;
 import net.minecraft.client.renderer.SubmitNodeCollector;
 import net.minecraft.client.renderer.entity.state.EntityRenderState;
@@ -50,9 +48,8 @@ public class CommonWorldRendererMixin implements WorldRendererAccess {
         }
     }
 
-    @Inject(method = "extractLevel", at = @At(value = "TAIL"))
-    private void afterEntityCountReset(DeltaTracker deltaTracker,
-            Camera camera, float deltaPartialTick, CallbackInfo info) {
+    @Inject(method = "submitEntities", at = @At(value = "TAIL"))
+    private void afterEntityCountReset(CallbackInfo info) {
         TooManyEntitiesClient.toRenderCount.clear();
         TooManyEntitiesClient.renderedCount.clear();
     }
